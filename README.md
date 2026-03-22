@@ -1,16 +1,71 @@
-## Hi there 👋
+# Hi, I'm Neomi Merced 👋
 
-<!--
-**neomi-merced/neomi-merced** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Associate, Registrar · Nightingale College
 
-Here are some ideas to get you started:
+I'm a Registrar professional with a passion for process improvement, 
+staff development, and building tools that make complex workflows 
+easier to learn and apply.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I Build
+
+I design and develop interactive training modules for Registrar staff, 
+combining instructional design principles with web development to create 
+engaging learning experiences.
+
+---
+
+## Projects
+
+### Re-Entry & STRE Processing Training
+Interactive training module for Registrar staff covering Traditional 
+Re-Entry, Short-Term Re-Entry, and Status Update processing workflows.
+
+- Built with Twine and SugarCube
+- Features branching scenarios, score tracking, and a flashcard deck
+- Published on GitHub Pages
+
+🔗 [View Training](https://neomi-merced.github.io/reentry-training/)
+📁 [View Repository](https://github.com/neomi-merced/reentry-training)
+
+---
+
+### Nursing Transfer Credit Evaluation Training
+Interactive training module for evaluating nursing transfer credits 
+against Nightingale College's institutional policies.
+
+- Built with HTML, CSS, and JavaScript
+- Features real-world case studies and decision-based scenarios
+- Published on GitHub Pages
+
+🔗 [View Training](https://neomi-merced.github.io/nursing-evaluation-training/)
+📁 [View Repository](https://github.com/neomi-merced/nursing-evaluation-training)
+
+---
+
+## Skills
+
+**Instructional Design**
+- Interactive scenario-based learning
+- Branching decision trees
+- Formative assessment design
+
+**Technical**
+- Twine / SugarCube
+- HTML / CSS / JavaScript
+- GitHub / GitHub Pages
+- Microsoft SharePoint
+- Microsoft Forms
+
+**Registrar Operations**
+- Re-Entry and STRE processing
+- Transfer credit evaluation
+- Program Plan and TCE management
+- Enrollment system workflows
+
+---
+
+## Connect With Me
+
+📧 Feel free to reach out through GitHub!
