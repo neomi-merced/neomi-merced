@@ -44,6 +44,19 @@ against Nightingale College's institutional policies.
 
 ---
 
+### New Employee Onboarding — First 30 Days Job Aid
+Visual job aid for new university employees covering the first 
+30 days of onboarding across three phases — Arrive, Learn, and Contribute.
+
+- Designed in Canva with custom color coding and iconography
+- Covers 24 checklist items across 3 onboarding phases
+- Includes key contacts, success metrics, and tips for a strong start
+- Shows instructional design applied to a different format and audience
+
+📁 [View Repository](https://github.com/neomi-merced/onboarding-job-aid)
+
+---
+
 ## Skills
 
 **Instructional Design**
@@ -55,6 +68,7 @@ against Nightingale College's institutional policies.
 - Twine / SugarCube
 - HTML / CSS / JavaScript
 - GitHub / GitHub Pages
+- Canva
 - Microsoft SharePoint
 - Microsoft Forms
 
