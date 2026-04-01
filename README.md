@@ -57,6 +57,21 @@ Visual job aid for new university employees covering the first
 
 ---
 
+### Schedule Change Training
+Interactive training module for Registrar staff covering all four 
+schedule change types — Add/Drop, Weeks 3–16, End of Semester, 
+and Future Semester changes.
+
+- Built with Twine, SugarCube, HTML, CSS, and JavaScript
+- Features drag & drop, sort steps, fill-in-the-blank, and multiple choice interactions
+- Includes annotated screenshots with hover popups and a flashcard study tool
+- Published on GitHub Pages
+
+🔗 [View Training](https://neomi-merced.github.io/schedule-change-training/)
+📁 [View Repository](https://github.com/neomi-merced/schedule-change-training)
+
+---
+
 ## Skills
 
 **Instructional Design**
